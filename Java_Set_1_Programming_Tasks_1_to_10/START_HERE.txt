@@ -1,0 +1,6 @@
+SET 1 – JAVA PROGRAMMING (TASKS 1–10)
+
+Each task folder contains Main.java and README.txt.
+Open one task folder in VS Code and run Main.java. Run tasks separately because each uses class Main.
+Change the sample values in Main.java to practise the other examples.
+Task 9 assumes positive array elements. Task 5 prints a message if a second distinct largest value does not exist.
